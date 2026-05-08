@@ -1,0 +1,47 @@
+
+INFRASTRUCTURE AS CODE (IaC) WITH TERRAFORM
+
+Project Description:
+This project automates AWS infrastructure deployment using Terraform.
+
+AWS Resources Created:
+- VPC
+- Public Subnet
+- Private Subnet
+- Internet Gateway
+- Route Table
+- Security Groups
+- EC2 Web Server Instance
+
+Terraform Files:
+provider.tf
+network.tf
+security.tf
+compute.tf
+variables.tf
+outputs.tf
+
+Commands Used:
+terraform init
+terraform plan
+terraform apply
+terraform destroy
+
+Project Workflow:
+1. Configure AWS CLI
+2. Create Terraform configuration files
+3. Initialize Terraform
+4. Generate execution plan
+5. Apply infrastructure changes
+6. Verify resources in AWS Console
+7. Destroy resources after testing
+
+Advantages:
+- Automation
+- Reduced manual work
+- Faster deployment
+- Infrastructure consistency
+- Scalability
+
+Result:
+AWS infrastructure was successfully deployed and managed using Terraform.
